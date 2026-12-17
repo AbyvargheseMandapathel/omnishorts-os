@@ -20,3 +20,43 @@ OmniShorts is a modern, full-stack content operating system built for digital cr
 - **Frontend:** Blade Templates & Custom Vanilla CSS Design System (Obsidian Dark Theme)
 - **Database:** SQLite / MySQL / PostgreSQL
 - **APIs:** Google Identity Services & YouTube Data API v3
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** PHP
+- **Last updated:** 2026-10-17
+- **License:** no license file yet
+
+### Project structure
+
+- `.editorconfig`
+- `.env.example`
+- `.gitattributes`
+- `.github/`
+- `.gitignore`
+- `.npmrc`
+- `.styleci.yml`
+- `CHANGELOG.md`
+- `app/`
+- `artisan`
+- `bootstrap/`
+- `composer.json`
+- `composer.lock`
+- `config/`
+- `database/`
+- `package.json`
+- `phpunit.xml`
+- `public/`
+- `resources/`
+- `routes/`
+- `storage/`
+- `tests/`
+- `vite.config.js`
+
+### Getting started
+
+```bash
+npm install
+npm run build
+```
